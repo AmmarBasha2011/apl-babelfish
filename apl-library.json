@@ -1,20 +1,20 @@
 {
-  "name": "babelfish",
-  "package": "babelfish",
-  "version": "1.0.0",
-  "title": "مكتبة babelfish — مكتبة babelfish للغة APL للغة APL",
-  "description": "مكتبة babelfish للغة APL. كلمات عربية للغة APL تلف حزمة babelfish.",
-  "entry": "babelfish_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "babelfish"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "babelfish"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-babelfish"
+ "name": "babelfish",
+ "package": "babelfish",
+ "version": "1.0.0",
+ "title": "مكتبة babelfish للغة APL",
+ "description": "مكتبة babelfish للغة APL. كلمات عربية للغة APL تلف حزمة babelfish.",
+ "entry": "babelfish_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "babelfish"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "babelfish"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-babelfish"
 }
